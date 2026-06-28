@@ -38,3 +38,9 @@ run-4:
 
 run-5:
     @python top*.py
+
+run-6:
+    @python more/product*.py
+
+run-7:
+    @python more/valid*.py
